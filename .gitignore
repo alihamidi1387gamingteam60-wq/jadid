@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# next.js / build output
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# tooling
+coverage/
+.turbo/
+.vercel/
+
+# environment
+.env*
+!.env.example
+
+# os / editor
+.DS_Store
+Thumbs.db
+
+# User-uploaded files are private runtime data
+backend/uploads/
+# Legacy development upload path; never add private photos to Git.
+backend/src/uploads/
+backend/node_modules
+
+# Offline shell is generated before Next build/dev
+public/offline-game/
+backend/node_modules
